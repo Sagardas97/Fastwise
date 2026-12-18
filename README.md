@@ -1,5 +1,7 @@
 # Fastwise
 
+[Source available · Noncommercial](#license)
+
 A fasting tracker for Android. Tap **I just ate** when you finish a meal and your fast starts from that moment. The running time stays in your notification bar until your next meal.
 
 ## Get it on your phone
@@ -81,3 +83,13 @@ To fix later:
 - `app/src/main/java/app/fastwise/widget`: home screen widget
 
 Kotlin, Jetpack Compose and Material 3. minSdk 26, targetSdk 35. No accounts, no internet permission, no tracking.
+
+## License
+
+Fastwise is source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE) starting with the commit that introduced this notice. You may use and modify the project for personal and other permitted purposes. When sharing copies, follow the license’s distribution and notice requirements.
+
+Required Notice: Copyright (c) 2026 Sagardas97
+
+For commercial use outside the license’s permissions, contact [Sagardas97](https://github.com/Sagardas97) for a separate license. No trademark rights are granted. Please use distinct branding for forks and do not imply official endorsement.
+
+The [previous revision](https://github.com/Sagardas97/Fastwise/tree/2ac3ce92114e8e13643cd85dbfe2ded0d211a537) and earlier material published under MIT remain available under the [original MIT terms](licenses/MIT-legacy.txt). Third-party code, fonts, images and other assets retain their respective licenses.
